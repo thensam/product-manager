@@ -1,0 +1,176 @@
+/* reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #121212; /* preto escuro */
+    color: #eee;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* navbar */
+.navbar {
+    background-color: #1a1a1a;
+    padding: 15px 20px;
+    border-bottom: 2px solid #6a0dad; /* roxo */
+    backdrop-filter: blur(5px);
+}
+
+.navbar-brand {
+    color: #eee;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: #9b30ff;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-nav {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.navbar-nav li a {
+    color: #eee;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar-nav li a:hover {
+    color: #9b30ff;
+}
+
+
+/* cards */
+.cadastro, .cad-div {
+    background-color: rgba(30, 30, 30, 0.7); /* preto com transparência */
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.card-header {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    text-align: center;
+    color: #6a0dad;
+}
+
+.cad-prod {
+    color: #9b30ff;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* form */
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.form-control {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background-color: #1e1e1e;
+    color: #eee;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #9b30ff;
+    outline: none;
+    box-shadow: 0 0 8px rgba(155,48,255,0.5);
+}
+
+/* buttons */
+button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-confirm {
+    background-color: #6a0dad;
+    color: #fff;
+    margin-right: 10px;
+}
+
+.btn-confirm:hover {
+    background-color: #9b30ff;
+}
+
+.btn-clear {
+    background-color: #333;
+    color: #eee;
+}
+
+.btn-clear:hover {
+    background-color: #555;
+}
+
+.tabela, .tabela-div {
+    background-color: rgba(30, 30, 30, 0.7); /* preto com transparência */
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 10px;
+    border-bottom: 1px solid #333;
+    text-align: center;
+}
+
+.tabela-warp { /* fix pra tabela bugada no mobile*/
+    width: 100%;
+    overflow-x: auto;
+}
+
+@media (max-width: 600px) {
+    .navbar-nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .container {
+        padding: 10px;
+    }
+}
